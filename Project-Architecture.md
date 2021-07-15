@@ -100,8 +100,15 @@ class HomeViewModel extends ChangeNotifier{
 
 ```
 
-We create function increase and decrease in homeViewModel 
-
-
-
-
+We create function `increase()` and `decrease()` in `HomeViewModel.dart` to take action all business logics.
+`HomeView.dart` is only for view the data. `HomeView.dart` uses `selector` from provider lib to select the specific type of data. look at this :
+  
+```dart
+Selector<HomeViewModel, int>(
+  selector: (context, viewModel) => viewModel.counter,
+  builder: (_, value, __) {
+     return Text("count $value");
+  }
+)
+```
+`viewModel.counter` is selected, so value is gonna be `int` type, `Selector<HomeViewModel, int>(` define the type data.
