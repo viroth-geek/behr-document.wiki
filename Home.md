@@ -6,9 +6,9 @@ Before you run with flavor, please change app environment in file **AppEnvironme
 class AppEnvironment {
 
   static String baseProductionURL = "https://behr-platform.com";
-  static String baseDevURL = "http://54.254.80.76/dev/behr-web/src/public";
-  static String baseStageURL = "http://54.254.80.76/stage/behr-web/src/public";
-  static String baseLocalURL = "http://192.168.0.56:8000";
+  static String baseDevURL = "***";
+  static String baseStageURL = "***";
+  static String baseLocalURL = "***";
 
   static String googleMapURL = "https://www.google.com/maps/search/?api=1&query";
   static String googleIOSMapURL = "https://www.google.com/maps/@";
