@@ -4,24 +4,22 @@ In tree structure, there are
 * `dart root`
    > `/api` : network service such `login`
 
-   > `/api` : network service such `login`
+   > `/component` : container custom widget such text, box view, check in/ check out (slider) button (in home scree)
 
-   > `/api` : network service such `login`
+   > `/constant` : fix value such as string or number
 
-   > `/api` : network service such `login`
+   > `/enum` : use for device value such type of user, type request
 
-   > `/api` : network service such `login`
+   > `/helper` : it is sub class which define style of widget, cache...
 
-   > `/api` : network service such `login`
+   > `/localization` : configuration changing language in app real time 
 
-   > `/api` : network service such `login`
+   > `/model` : contains all classes for mapping field from network
 
-   > `/api` : network service such `login`
+   > `/utils` : containers form validator, share preference, time convertor
 
-   > `/api` : network service such `login`
+   > `/value` : fix value such as color, margin
 
-   > `/api` : network service such `login`
+   > `/view_model` : contains all view model classes. All classes are used with provider library (state management)
 
-   > `/api` : network service such `login`
-
-   > `/api` : network service such `login`
+   > `/view` : screen classes such home page, setting ...
