@@ -26,13 +26,21 @@ class AppEnvironment {
 ### 1 - Run app for android and ios
 **for android with flavor**
 
-`flutter run --flavor production -t lib/main.dart : for production ` 
+``` dart
+flutter run --flavor production -t lib/main.dart : for production 
+``` 
 
-`flutter run --flavor stage -t lib/main.dart: for stage `
+``` dart
+flutter run --flavor stage -t lib/main.dart: for stage 
+```
 
-`flutter run --flavor dev -t lib/main.dart: for dev`
+``` dart 
+flutter run --flavor dev -t lib/main.dart: for dev
+```
 
 **for Ios without flavor**
 
-`flutter run ios`
+``` dart
+flutter run ios
+```
 
