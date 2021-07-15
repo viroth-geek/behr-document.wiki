@@ -12,9 +12,96 @@ Work flow for MVVM architecture
 
 ![work flow](https://s3.ap-south-1.amazonaws.com/mindorks-server-uploads/mvvm.png)
 
-Example 
 
-Main character in app is **[Provider](https://pub.dev/packages/provider)**
+
+This **example** will show how to implement real work with provider and using mvvm architecture
+
+**home_view.dart**
+
+``` dart
+
+class Home extends StatefulWidget {
+  const Home({Key? key}) : super(key: key);
+
+  @override
+  _HomeState createState() => _HomeState();
+}
+
+class _HomeState extends State<Home> {
+  late HomeViewModel? homeViewModel;
+
+  @override
+  void initState(){
+    WidgetsBinding.instance!.addPostFrameCallback((_) async{
+      homeViewModel = Provider.of<HomeViewModel>(context, listen: false);
+    });
+    super.initState();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+        appBar: AppBar(),
+        body: Center(
+          child: Container(
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                Selector<HomeViewModel, int>(
+                  selector: (context, viewModel) => viewModel.counter,
+                  builder: (_, value, __) {
+                    return Text("count $value");
+                  },
+                ),
+                TextButton(
+                  onPressed: () {
+                    homeViewModel?.increase();
+                  },
+                  child: Text("Increase"),
+                ),
+                TextButton(
+                  onPressed: () {
+                    homeViewModel?.decrease();
+                  },
+                  child: Text("decrease"),
+                ),
+              ],
+            ),
+          ),
+        ));
+  }
+}
+```
+
+`view_model.dart`
+
+```dart
+
+class HomeViewModel extends ChangeNotifier{
+
+  int _counter = 0;
+  String name = "";
+
+  int get counter => _counter;
+  set counter(int value) {
+    _counter = value;
+    notifyListeners();
+  }
+
+  void increase() {
+    counter++;
+  }
+
+  void decrease() {
+    counter--;
+  }
+}
+
+```
+
+We create function increase and decrease in homeViewModel 
+
 
 
 
