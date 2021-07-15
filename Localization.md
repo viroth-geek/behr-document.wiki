@@ -53,7 +53,7 @@ TextButton(
 
 
 
-**Note** 
+**Note** *
 * you need to name it as file's name: Example `indonesia.json` this line of code must be like this 
    ``` dart 
    LanguageWrapper.updateLocale(context, "kh")
