@@ -103,5 +103,5 @@ class KontaktBeaconMethodHandler(private var proximityManager: ProximityManager,
 
 ```
 
-it will call back response to flutter application.
+* Flutter application get signal from native code and check the status `in range` or `out range`
   
