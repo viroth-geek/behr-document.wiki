@@ -43,4 +43,14 @@ flutter run --flavor dev -t lib/main.dart: for dev
 ``` dart
 flutter run ios
 ```
+**Build app bundle for android**
 
+``` dart
+flutter build appbundle --no-shrink --flavor dev -t lib/main.dart
+```
+``` dart
+flutter build appbundle --no-shrink --flavor stage -t lib/main.dart
+```
+``` dart
+flutter build appbundle --no-shrink --flavor production -t lib/main.dart
+```
