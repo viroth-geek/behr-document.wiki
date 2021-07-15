@@ -2,7 +2,8 @@
 
 Before you run with flavor, please change app environment in file **AppEnvironment.dart**
 
-`class AppEnvironment {
+``` dart
+class AppEnvironment {
 
   static String baseProductionURL = "https://behr-platform.com";
   static String baseDevURL = "http://54.254.80.76/dev/behr-web/src/public";
@@ -19,7 +20,8 @@ Before you run with flavor, please change app environment in file **AppEnvironme
   int receiveTimeout = 300000;
   int connectTimeout = 300000;
 
-}`
+}
+```
 
 ### 1 - Run app for android and ios
 **for android with flavor**
