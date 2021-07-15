@@ -23,7 +23,7 @@ kh.json
 }
 ```
 
-if you wanna add more languages, just create new file `.json` and add key and value the same `kh.json and en.json` is enough.
+I/f you wanna add more languages, just create new file `.json` and add key and value the same `kh.json and en.json` is enough.
 
 Changing localize can be done like this, just look at file named `root/views/setting/language_view.dart`
 
