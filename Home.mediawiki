@@ -8,8 +8,7 @@ Project flavor
 
 `flutter run --flavor dev -t lib/main.dart: for dev`
 
-
-@override
+  `@override
   Widget build(BuildContext context) {
     LanguageConfig languageConfig = LanguageWrapper.of(context);
     return Scaffold(
@@ -21,5 +20,7 @@ Project flavor
           },
       ),
     );
-  }
+  }`
+
+
 
