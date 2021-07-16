@@ -27,15 +27,15 @@ class AppEnvironment {
 **for android with flavor**
 
 ``` dart
-flutter run --flavor production -t lib/main.dart : for production 
+flutter run --flavor production -t lib/main.dart
 ``` 
 
 ``` dart
-flutter run --flavor stage -t lib/main.dart: for stage 
+flutter run --flavor stage -t lib/main.dart
 ```
 
 ``` dart 
-flutter run --flavor dev -t lib/main.dart: for dev
+flutter run --flavor dev -t lib/main.dart
 ```
 
 **for Ios without flavor**
