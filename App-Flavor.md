@@ -43,7 +43,7 @@ flutter run --flavor dev -t lib/main.dart: for dev
 ``` dart
 flutter run ios
 ```
-**Build app bundle for android**
+**Build app bundle for Android**
 
 ``` dart
 flutter build appbundle --no-shrink --flavor dev -t lib/main.dart
@@ -54,3 +54,11 @@ flutter build appbundle --no-shrink --flavor stage -t lib/main.dart
 ``` dart
 flutter build appbundle --no-shrink --flavor production -t lib/main.dart
 ```
+
+**Build app bundle for iOS**
+
+first, you need to run command 
+```dart
+flutter build iOS
+```
+then open project in Xcode and wait until indexing success. After that start to archive it.  That's it.
