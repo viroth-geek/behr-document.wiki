@@ -1,6 +1,8 @@
 ### This will show how plugin works in flutter application
 
-In file `kontakt_beacon/blob/master/lib/kontakt_beacon.dart`, there is a function called `setupEventListener()`. This function is used for listen stream data from native by flutter ** bridge ** ( bridge is the way how native and hybrid can be connected each other ).
+### In library ⚖️
+
+Look at a file located at `kontakt_beacon/blob/master/lib/kontakt_beacon.dart`, there is a function called `setupEventListener()`. This function is used for listen stream data from native by flutter ** bridge ** ( bridge is the way how native and hybrid can be connected each other ).
 
 ```dart 
   MethodChannel _channel = MethodChannel('vaifat.planb.kontakt_beacon/methodChannel');
@@ -25,4 +27,11 @@ In file `kontakt_beacon/blob/master/lib/kontakt_beacon.dart`, there is a functio
   }
 ```
 
-We encode from stream event to object called
+you can print to see the data.
+
+### In flutter application 📱
+
+Look at file `rst_home_view.dart` 
+
+**step**
+1. First, you need init beacon unique_id, namespace_id, and  and send it plugin then plug in will send to native code
