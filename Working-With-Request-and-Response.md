@@ -103,5 +103,37 @@ Map<String, dynamic> _$UserToJson(User instance) => <String, dynamic>{
 };
 ```
 
-2. Second, in `api_service.dart`
+2. Second, working with network request in file `api_service.dart`
 
+```dart
+static Future<User> getUser({
+  String token,
+  @required Login login,
+  @required int requestId,
+}) async {
+  var url = "***/user";
+  try {
+    var response = await _httpClient.dio.post(url,
+      data: {
+        "host": login.host,
+        "port": login.port,
+        "db": login.db,
+        "usr": login.usr,
+        "pwd": login.pwd,
+        "scm": login.scm,
+        "acc_id": login.accountId,
+        "request_id": requestId,
+      },
+      options: Options(headers: {HttpHeaders.authorizationHeader: "Bearer $token"}),
+    );
+    var data = BaseResponse.fromJson(response.data, OvertimeReportPaymentDetailResponse.fromJson(response.data['data']));
+    if (data.success) {
+      return data.data;
+    }
+    throw ServerMessageException(data.message);
+  } on DioError catch (e) {
+    throw Exception(e);
+  }
+}
+```
+3. Third, working with view model 
