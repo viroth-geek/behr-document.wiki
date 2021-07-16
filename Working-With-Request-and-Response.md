@@ -109,7 +109,6 @@ Map<String, dynamic> _$UserToJson(User instance) => <String, dynamic>{
 static Future<User> getUser({
   String token,
   @required Login login,
-  @required int requestId,
 }) async {
   var url = "***/user";
   try {
@@ -122,7 +121,6 @@ static Future<User> getUser({
         "pwd": login.pwd,
         "scm": login.scm,
         "acc_id": login.accountId,
-        "request_id": requestId,
       },
       options: Options(headers: {HttpHeaders.authorizationHeader: "Bearer $token"}),
     );
@@ -137,3 +135,30 @@ static Future<User> getUser({
 }
 ```
 3. Third, working with view model 
+
+```dart
+class UserViewModel extends ChangeNotifier {
+    User _user;
+
+    User get user => _user;
+    set viewState(User value) {
+        _user = value;
+        notifyListeners();
+   }
+
+   Future<void> getUser({
+      @required Login login,
+   }) async {
+      try {
+        viewState = ViewState.Loading;
+        User userResponse = await APIService.getUser(
+          token: AppSharePreference.instance.get(Constant.token),
+          login: login,
+        );
+        user = userResponse;
+      } catch (e) {
+        print("error $e");
+      }
+   }
+}
+```
