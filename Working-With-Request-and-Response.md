@@ -169,5 +169,26 @@ class UserViewModel extends ChangeNotifier {
 4. In view, `homeView.dart`. We use selector from Provider to select the specific object information to show in view
 
 ```dart
-
+@override
+Widget build(BuildContext context) {
+  return Scaffold(
+    appBar: AppBar(),
+    body: Center(
+      child: Selector<HomeViewModel, User>(
+        selector: (context, viewModel) => viewModel.user,
+        builder: (_, value, __) {
+          if (value != null)
+            return Column(
+              children: [
+                Text("user id ${value.id}"),
+                Text("user name ${value.name}")
+              ],
+            );
+          else
+            return Container();
+        },
+      ),
+    ),
+  );
+}
 ```
