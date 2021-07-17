@@ -44,8 +44,8 @@ We use `builder_runner` and `json_serializable` libs
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  build_runner: ^1.0.0
-  json_serializable: ^3.2.3
+  build_runner: LASTER_VERSION
+  json_serializable: LASTEST_VERSION
 ```
 
 1. First, create model name ` user.dart` and `user.g.dart`
