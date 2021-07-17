@@ -54,9 +54,9 @@ TextButton(
 
 
 **Note** *
-* you need to name it as file's name: Example `indonesia.json` this line of code must be like this 
+* you need to name it as file's name: Example `id.json` this line of code must be like this 
    ``` dart 
-   LanguageWrapper.updateLocale(context, "kh")
+   LanguageWrapper.updateLocale(context, "in")
    ```
 * After update locale, don't forget to save into local share preference too.
 * When opening app again, we check localize and set to locale
