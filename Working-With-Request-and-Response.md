@@ -24,7 +24,7 @@ Before request, application must include header and body
 ```
 
  
-**In `response` in each every end-point, there are 3 main fields. Those are **
+**In `response` each every end-point, there are 3 main fields. Those are **
 
 ``` json
 {
