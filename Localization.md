@@ -60,3 +60,4 @@ TextButton(
    ```
 * After update locale, don't forget to save into local share preference too.
 * When opening app again, we check localize and set to locale
+
