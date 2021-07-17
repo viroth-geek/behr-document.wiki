@@ -1,6 +1,6 @@
 ### This will show how plugin works in flutter application
 
-### In library ⚖️
+### In library ⚖️ (`Andorid`)
 
 Look at a file located at `kontakt_beacon/blob/master/lib/kontakt_beacon.dart`, there is a function called `setupEventListener()`. This function is used for listen stream data from native by flutter ** bridge ** ( bridge is the way how native and hybrid can be connected each other ).
 
@@ -26,6 +26,8 @@ Look at a file located at `kontakt_beacon/blob/master/lib/kontakt_beacon.dart`, 
     }
   }
 ```
+### In library ⚖️ (`iOS`)
+In iOS document is working...
 
 you can print to see the data.
 
