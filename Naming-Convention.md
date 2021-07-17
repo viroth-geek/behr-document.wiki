@@ -1,6 +1,6 @@
 In application convention, we use lowercase with underscore
 
-**Note** : There are to type of user in the application, so let named file like this
+**Note** : There are to type of user in the application, so let name file like this
 
 `rst = request`
 
@@ -32,3 +32,4 @@ In application convention, we use lowercase with underscore
 
 `user.g.dart`
 
+* For other file such as component, function in utils, it doesn't matter, just name those files more scence
