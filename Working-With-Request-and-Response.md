@@ -169,6 +169,16 @@ class UserViewModel extends ChangeNotifier {
 4. In view, `homeView.dart`. We use selector from Provider to select the specific object information to show in view
 
 ```dart
+
+@override
+void initState(){
+  WidgetsBinding.instance!.addPostFrameCallback((_) async{
+    homeViewModel = Provider.of<HomeViewModel>(context, listen: false);
+    await homeViewModel.getUser();
+  });
+  super.initState();
+}
+
 @override
 Widget build(BuildContext context) {
   return Scaffold(
